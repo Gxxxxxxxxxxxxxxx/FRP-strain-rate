@@ -1,3 +1,3 @@
-使用前只需要修改代码中第 42 行的 Excel 文件名称，即可运行。
+Create a new Excel file, import the values from the database, replace the text data with labels, and replace the name of the newly created Excel file with the one specified in line 42 of the code. Then, you can run it.
 
 
